@@ -265,7 +265,7 @@ This specific tutorial was written for Debian Jessie. Some command may vary depe
 * Run `useradd -m -s /bin/bash steam` to add a user named "steam" and give it a password by running `passwd steam`
 * Give steam `sudo` privileges by running `usermod -aG sudo steam`
 * Switch to steam by running `su steam`
-* Create new Directory for steamCMD by running `mkdir ~/steamcmd && cd ~/steamcd`
+* Create new Directory for steamCMD by running `mkdir ~/steamcmd && cd ~/steamcmd`
 
 <b>Step 2: (Setup SteamCMD)</b>
 _Note: This part varies per operating system, please visit [this link](https://developer.valvesoftware.com/wiki/SteamCMD#Linux) if you are running something other then Debian or Ubuntu)_
